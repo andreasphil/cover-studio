@@ -44,6 +44,7 @@
   }
 
   .studio-config {
+    background: var(--c-surface-bg);
     border-right: var(--border-width) solid var(--c-border);
     grid-column: 1;
     grid-row: 1;
@@ -302,7 +303,7 @@
     transition-property: box-shadow;
 
     &:has(:checked) {
-      box-shadow: 0 0 0 2px var(--c-bg), 0 0 0 4px var(--primary);
+      box-shadow: 0 0 0 2px var(--c-surface-bg), 0 0 0 4px var(--primary);
     }
 
     &:has(:focus-visible) {
