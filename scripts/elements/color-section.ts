@@ -37,7 +37,7 @@ export class ColorSection extends SettingsSection {
       <cs-slider name="shift" label="Hue shift" min="-180" max="180" step="1" format="shift"></cs-slider>
       <label class="toggle">
         <input type="checkbox" name="accent" />
-        Accent: give the core and specks a contrasting colour
+        Accent: add contrasting color
       </label>
       <div class="color-field">
         ${slots
