@@ -7,10 +7,15 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
   },
   "packageManager": "pnpm@10.28.0",
   "devDependencies": {
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.4"
   },
