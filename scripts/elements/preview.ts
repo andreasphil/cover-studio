@@ -13,6 +13,8 @@ export class Preview extends BaseElement {
 
   #frame = document.createElement("div");
 
+  #image = document.createElement("div");
+
   #canvas = document.createElement("canvas");
 
   #warning = document.createElement("p");
@@ -53,7 +55,9 @@ export class Preview extends BaseElement {
     this.#busy.className = "preview-busy";
     this.#busy.textContent = "Rendering 3000×3000…";
     this.#busy.hidden = true;
-    this.#frame.append(this.#canvas, this.#busy);
+    this.#image.className = "preview-image";
+    this.#image.append(this.#canvas);
+    this.#frame.append(this.#image, this.#busy);
     this.#canvas.setAttribute("role", "img");
     this.#canvas.setAttribute("aria-label", "Cover preview");
     this.#warning.className = "preview-warning";
