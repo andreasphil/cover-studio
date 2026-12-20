@@ -1,6 +1,12 @@
 import { isHex, shiftColors, withAccent, type Colors } from "./color.ts";
 import { findPalette, palettes } from "./data/palettes.ts";
-import { isPatternKey, patternKeys, patterns, type Align, type PatternKey } from "./data/patterns.ts";
+import {
+  isPatternKey,
+  patternKeys,
+  patterns,
+  type Align,
+  type PatternKey,
+} from "./data/patterns.ts";
 import { Store } from "./lib.ts";
 
 export type Font = "inter" | "fraunces";
@@ -87,7 +93,11 @@ export function colorsOf(s: Settings): Colors {
   return s.accent ? withAccent(shifted) : shifted;
 }
 
-export function change<K extends keyof Settings>(s: Settings, key: K, value: Settings[K]): Settings {
+export function change<K extends keyof Settings>(
+  s: Settings,
+  key: K,
+  value: Settings[K],
+): Settings {
   switch (key) {
     case "pattern":
       return { ...s, pattern: value as PatternKey, ...geometry(value as PatternKey) };
@@ -155,7 +165,8 @@ function restore(raw: Record<string, unknown>): Settings {
     if (typeof raw[key] === typeof fallback) s[key] = raw[key];
   }
 
-  if (!isPatternKey(s.pattern)) Object.assign(s, { pattern: defaults.pattern, ...geometry(defaults.pattern) });
+  if (!isPatternKey(s.pattern))
+    Object.assign(s, { pattern: defaults.pattern, ...geometry(defaults.pattern) });
   if (!oneOf(fonts, s.font)) s.font = defaults.font;
   if (!oneOf(weights, s.weight)) s.weight = defaults.weight;
   if (!oneOf(aligns, s.align)) s.align = defaults.align;

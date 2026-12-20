@@ -6,7 +6,12 @@ import { settings, shuffleShape, surprise } from "../state.ts";
 
 const MAX_PREVIEW_SIZE = 1400;
 
-const FONTS = ['700 40px "Inter Display"', '600 40px "Inter Display"', '700 40px "Fraunces"', '600 40px "Fraunces"'];
+const FONTS = [
+  '700 40px "Inter Display"',
+  '600 40px "Inter Display"',
+  '700 40px "Fraunces"',
+  '600 40px "Fraunces"',
+];
 
 export class Preview extends BaseElement {
   static tag = "cs-preview";

@@ -47,7 +47,8 @@ function balance(words: string[], width: (t: string) => number, maxWidth: number
 function layout(ctx: Ctx, px: number, s: Settings) {
   const base = (px * s.size) / 100;
   const maxWidth = px * (1 - 2 * MARGIN);
-  const family = s.font === "fraunces" ? '"Fraunces", Georgia, serif' : '"Inter Display", sans-serif';
+  const family =
+    s.font === "fraunces" ? '"Fraunces", Georgia, serif' : '"Inter Display", sans-serif';
   ctx.font = `${s.weight} ${base}px ${family}`;
 
   let size = base;

@@ -8,8 +8,27 @@ export const OUTPUT_SIZE = 3000;
 const VERTEX_SHADER = "attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}";
 
 const UNIFORMS = [
-  "uAlign", "uRes", "uTile", "uFull", "uN", "uAngle", "uWidth", "uFlow", "uBright", "uDark",
-  "uGrain", "uSeed", "uOut", "uCenter", "uBase", "uC0", "uC1", "uC2", "uC3", "uL", "uM",
+  "uAlign",
+  "uRes",
+  "uTile",
+  "uFull",
+  "uN",
+  "uAngle",
+  "uWidth",
+  "uFlow",
+  "uBright",
+  "uDark",
+  "uGrain",
+  "uSeed",
+  "uOut",
+  "uCenter",
+  "uBase",
+  "uC0",
+  "uC1",
+  "uC2",
+  "uC3",
+  "uL",
+  "uM",
 ] as const;
 
 type Uniform = (typeof UNIFORMS)[number];
@@ -121,7 +140,8 @@ export class Renderer {
 
     const gl = this.#gl;
     const pattern = patterns[key];
-    const fragment = (pattern.cores ? "#define CORES\n" : "") + main.replace("/*PATTERN*/", pattern.shader);
+    const fragment =
+      (pattern.cores ? "#define CORES\n" : "") + main.replace("/*PATTERN*/", pattern.shader);
 
     const program = gl.createProgram();
     gl.attachShader(program, this.#shader(gl.VERTEX_SHADER, VERTEX_SHADER));

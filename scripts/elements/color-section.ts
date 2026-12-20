@@ -34,14 +34,29 @@ export class ColorSection extends SettingsSection {
           )
           .join("")}
       </fieldset>
-      <cs-slider name="shift" label="Hue shift" min="-180" max="180" step="1" format="shift"></cs-slider>
+      <cs-slider
+        name="shift"
+        label="Hue shift"
+        min="-180"
+        max="180"
+        step="1"
+        format="shift"
+      ></cs-slider>
       <label class="toggle">
         <input type="checkbox" name="accent" />
         Accent: add contrasting color
       </label>
       <div class="color-field">
         ${slots
-          .map(([slot, label]) => html`<input type="color" name="custom-${slot}" title="${label}" aria-label="${label}" />`)
+          .map(
+            ([slot, label]) =>
+              html`<input
+                type="color"
+                name="custom-${slot}"
+                title="${label}"
+                aria-label="${label}"
+              />`,
+          )
           .join("")}
         <span>Tap to fine-tune</span>
       </div>

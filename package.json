@@ -12,14 +12,14 @@
     "format": "oxfmt",
     "format:check": "oxfmt --check"
   },
-  "packageManager": "pnpm@10.28.0",
+  "dependencies": {
+    "@andreasphil/design-system": "github:andreasphil/design-system"
+  },
   "devDependencies": {
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.4"
   },
-  "dependencies": {
-    "@andreasphil/design-system": "github:andreasphil/design-system"
-  }
+  "packageManager": "pnpm@10.28.0"
 }
