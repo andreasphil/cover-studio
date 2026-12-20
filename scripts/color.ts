@@ -47,7 +47,14 @@ function hexToOklch(hex: string): [number, number, number] {
 }
 
 const toHex = (rgb: Rgb): string =>
-  "#" + rgb.map((v) => Math.round(v * 255).toString(16).padStart(2, "0")).join("");
+  "#" +
+  rgb
+    .map((v) =>
+      Math.round(v * 255)
+        .toString(16)
+        .padStart(2, "0"),
+    )
+    .join("");
 
 const okHex = (L: number, C: number, h: number): string =>
   toHex(oklchToRgb(L, C, ((h % 360) + 360) % 360));

@@ -9,7 +9,13 @@ export class LabelSection extends SettingsSection {
   protected render(): void {
     this.innerHTML = html`
       <h2>Label</h2>
-      <textarea name="label" rows="2" placeholder="Playlist name" aria-label="Label" data-no-resize></textarea>
+      <textarea
+        name="label"
+        rows="2"
+        placeholder="Playlist name"
+        aria-label="Label"
+        data-no-resize
+      ></textarea>
       <label class="toggle">
         <input type="checkbox" name="auto" />
         Balance line breaks automatically
@@ -26,7 +32,14 @@ export class LabelSection extends SettingsSection {
         <legend>Position</legend>
         ${choices("align", aligns)}
       </fieldset>
-      <cs-slider name="size" label="Text size" min="6" max="16" step="0.1" format="fixed"></cs-slider>
+      <cs-slider
+        name="size"
+        label="Text size"
+        min="6"
+        max="16"
+        step="0.1"
+        format="fixed"
+      ></cs-slider>
       <label class="color-field"><input type="color" name="textColor" />Text color</label>
     `;
   }

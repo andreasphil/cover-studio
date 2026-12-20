@@ -24,14 +24,25 @@ export class PatternSection extends SettingsSection {
             (key) => html`
               <label class="thumbnail">
                 <input type="radio" name="pattern" value="${key}" />
-                <canvas data-pattern="${key}" width="${THUMBNAIL_SIZE}" height="${THUMBNAIL_SIZE}"></canvas>
+                <canvas
+                  data-pattern="${key}"
+                  width="${THUMBNAIL_SIZE}"
+                  height="${THUMBNAIL_SIZE}"
+                ></canvas>
                 <span>${patterns[key].name}</span>
               </label>
             `,
           )
           .join("")}
       </fieldset>
-      <cs-slider name="angle" label="Angle" min="-180" max="180" step="1" format="degrees"></cs-slider>
+      <cs-slider
+        name="angle"
+        label="Angle"
+        min="-180"
+        max="180"
+        step="1"
+        format="degrees"
+      ></cs-slider>
       <cs-slider name="cx" label="Light X" min="-0.2" max="1.2" format="percent"></cs-slider>
       <cs-slider name="cy" label="Light Y" min="-0.2" max="1.2" format="percent"></cs-slider>
       <cs-slider name="width" label="Beam width" min="0.3" max="3" format="percent"></cs-slider>
@@ -45,7 +56,9 @@ export class PatternSection extends SettingsSection {
     try {
       for (const canvas of this.querySelectorAll<HTMLCanvasElement>("canvas[data-pattern]")) {
         const key = canvas.dataset.pattern as keyof typeof patterns;
-        canvas.getContext("2d")!.drawImage(renderer().draw(thumbnailSettings(key), THUMBNAIL_SIZE), 0, 0);
+        canvas
+          .getContext("2d")!
+          .drawImage(renderer().draw(thumbnailSettings(key), THUMBNAIL_SIZE), 0, 0);
       }
     } catch (error) {
       console.error(error);
