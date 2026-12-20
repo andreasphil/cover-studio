@@ -12,7 +12,7 @@ export class LabelSection extends SettingsSection {
       <textarea name="label" rows="2" placeholder="Playlist name" aria-label="Label" data-no-resize></textarea>
       <label class="toggle">
         <input type="checkbox" name="auto" />
-        Balance line breaks automatically (your own line breaks always win)
+        Balance line breaks automatically
       </label>
       <fieldset>
         <legend>Font</legend>
