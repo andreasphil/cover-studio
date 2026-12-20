@@ -2,29 +2,26 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="theme-color" content="oklch(72% 0.15 165)" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="oklch(66% 0.15 165)" media="(prefers-color-scheme: dark)" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="oklch(99% 0.001 250)" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="oklch(15% 0.005 250)" media="(prefers-color-scheme: dark)" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="icon" href="/favicon.png" sizes="any" />
     <link rel="manifest" href="/manifest.json" />
     <title>Cover Studio</title>
-
-    <!-- Styles -->
     <link rel="stylesheet" href="./style/style.css" />
-
-    <!-- App scripts -->
-    <script async type="module" src="./scripts/app.ts"></script>
+    <script type="module" src="./scripts/app.ts"></script>
   </head>
 
   <body>
-    <div data-has-fallback>
-      <div id="app"></div>
-
-      <!-- Show a loading state while the app is starting -->
-      <div data-fallback-for="empty">
-        <p aria-busy="true"><small>Loading ...</small></p>
+    <main class="studio">
+      <cs-preview class="studio-preview"></cs-preview>
+      <div class="studio-config">
+        <cs-label></cs-label>
+        <cs-pattern></cs-pattern>
+        <cs-color></cs-color>
+        <cs-mood></cs-mood>
       </div>
-    </div>
+    </main>
   </body>
 </html>
