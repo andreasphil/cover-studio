@@ -1,7 +1,6 @@
 @layer base, components, utils;
 
 @import "@andreasphil/design-system/style.css" layer(base);
-@import "./inputs.css" layer(base);
 @import "@andreasphil/design-system/utils.css" layer(utils);
 @import "./fonts.css";
 
