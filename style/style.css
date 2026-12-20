@@ -279,44 +279,35 @@
 
   .thumbnails {
     display: grid;
-    gap: .75rem;
-    grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr));
+    gap: 1rem .75rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     margin: 0;
   }
 
   .thumbnail {
+    --internal-ring: 3px;
     cursor: pointer;
     display: flex;
     flex-direction: column;
     font-size: var(--font-size-small);
-    gap: .375rem;
+    gap: calc(.375rem + 2 * var(--internal-ring));
     text-align: center;
 
     & canvas {
       aspect-ratio: 1;
       border-radius: var(--border-radius);
-      box-shadow: 0 0 0 0 var(--primary);
       display: block;
-      transition: var(--transition);
-      transition-property: box-shadow;
       width: 100%;
     }
 
-    &:hover canvas {
-      box-shadow: 0 0 0 2px var(--c-border);
+    &:has(:focus-visible) canvas {
+      outline: var(--internal-ring) dashed var(--c-fg-variant);
+      outline-offset: var(--internal-ring);
     }
 
     &:has(:checked) canvas {
-      box-shadow: 0 0 0 4px var(--primary);
-    }
-
-    &:has(:checked) span {
-      font-weight: var(--font-weight-medium);
-    }
-
-    &:has(:focus-visible) canvas {
-      outline-offset: 6px;
-      outline: var(--outline);
+      outline: var(--internal-ring) solid var(--primary);
+      outline-offset: var(--internal-ring);
     }
   }
 
