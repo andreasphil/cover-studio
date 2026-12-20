@@ -2,6 +2,7 @@
 
 @import "@andreasphil/design-system/style.css" layer(base);
 @import "@andreasphil/design-system/utils.css" layer(utils);
+@import "./fonts.css";
 
 @layer components {
   /* Application styles */
