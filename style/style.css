@@ -224,6 +224,13 @@
     font-size: var(--font-size-small);
     gap: .5rem;
     margin-top: 1rem;
+
+    & input[type="color"] {
+      --internal-size: 2.0625rem;
+      flex: none;
+      margin: 0;
+      padding: .1875rem;
+    }
   }
 
   .chips {
