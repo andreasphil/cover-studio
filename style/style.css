@@ -1,0 +1,8 @@
+@layer base, components, utils;
+
+@import "../vendor/design-system.css" layer(base);
+@import "../vendor/design-system-utils.css" layer(utils);
+
+@layer components {
+  /* Application styles */
+}
