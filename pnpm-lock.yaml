@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@andreasphil/design-system':
-        specifier: github:andreasphil/design-system
-        version: git+https://git@github.com:andreasphil/design-system.git#442098863168b8468f2783d34e7dd3df714bfc89
+        specifier: github:andreasphil/design-system#v0.70.0
+        version: git+https://git@github.com:andreasphil/design-system.git#4da20d3618846da811ca28ed5c81647f251c32bd
     devDependencies:
       oxfmt:
         specifier: ^0.83.0
@@ -27,8 +27,8 @@ importers:
 
 packages:
 
-  '@andreasphil/design-system@git+https://git@github.com:andreasphil/design-system.git#442098863168b8468f2783d34e7dd3df714bfc89':
-    resolution: {commit: 442098863168b8468f2783d34e7dd3df714bfc89, repo: git@github.com:andreasphil/design-system.git, type: git}
+  '@andreasphil/design-system@git+https://git@github.com:andreasphil/design-system.git#4da20d3618846da811ca28ed5c81647f251c32bd':
+    resolution: {commit: 4da20d3618846da811ca28ed5c81647f251c32bd, repo: https://github.com/andreasphil/design-system.git, type: git}
     version: 0.70.0
 
   '@oxc-project/types@0.163.0':
@@ -692,7 +692,7 @@ packages:
 
 snapshots:
 
-  '@andreasphil/design-system@git+https://git@github.com:andreasphil/design-system.git#442098863168b8468f2783d34e7dd3df714bfc89': {}
+  '@andreasphil/design-system@git+https://git@github.com:andreasphil/design-system.git#4da20d3618846da811ca28ed5c81647f251c32bd': {}
 
   '@oxc-project/types@0.163.0': {}
 

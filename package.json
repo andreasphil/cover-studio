@@ -13,7 +13,7 @@
     "format:check": "oxfmt --check"
   },
   "dependencies": {
-    "@andreasphil/design-system": "github:andreasphil/design-system"
+    "@andreasphil/design-system": "github:andreasphil/design-system#v0.70.0"
   },
   "devDependencies": {
     "oxfmt": "^0.83.0",
